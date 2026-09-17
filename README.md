@@ -1,9 +1,11 @@
 # DevOps Capstone Project
 
 ![Build Status](https://github.com/chrismich-k/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
-
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
+
+[![IBM Specialization Completed](https://img.shields.io/badge/IBM-Specialization_Completed-0530ad?style=flat-square&logo=ibm&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/LJBLUTTJK1Q5)
+[![Credly Badge](https://img.shields.io/badge/Credly-Verified_Badge-orange?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/badges/d5c6bf83-3787-4a00-a8e4-b0673c5f85dd/public_url)
 
 This microservice provides a robust API for managing customer data within an e-commerce ecosystem. It was developed as the final **Capstone Project** for the [IBM DevOps and Software Engineering Professional Certificate](https://www.coursera.org/professional-certificates/devops-and-software-engineering).
 
